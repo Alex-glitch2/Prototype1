@@ -21,7 +21,7 @@ public class PlayerController : MonoBehaviour
         horizontalInput = Input.GetAxis("Horizontal");
         forwardInput = Input.GetAxis("Vertical");
         // Move the vehicle forward based on vertical input
-        transform.Translate(Vector3.forward * Time.deltaTime * speed * forwardInput);
+        transform.Translate(Vector3.forward * speed * Time.deltaTime * forwardInput);
         // Rotates the car based on horizontal Input
         transform.Rotate(Vector3.up, turnspeed * horizontalInput * Time.deltaTime);
         
